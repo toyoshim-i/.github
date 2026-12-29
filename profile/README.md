@@ -29,6 +29,7 @@ Zero-install live demos running directly in the browser. Browse the interactive 
 | **`DOC-01`** | **[kinema](https://github.com/toyoshim-i/kinema)** | **[📖 Online Manual](https://toyoshim-i.github.io/kinema/)** | Offline hardware description toolchain for designing PCBs in a strict structural subset of Verilog (`.v`) with KiCad netlist generation and equivalence verification. |
 | **`DOC-02`** | **[agent-man](https://github.com/toyoshim-i/agent-man)** | **[📖 Online Manual](https://toyoshim-i.github.io/agent-man/)** | Context-engineering-free, agent-native documentation and MCP engine that turns Markdown into on-demand CLI guides (`guide <topic>`), `SKILL.md`, and `llms.txt`. |
 | **`DOC-03`** | **[aun](https://github.com/toyoshim-i/aun)** | **[📖 Online Manual](https://toyoshim-i.github.io/aun/)** | Z80 systems programming language and integrated toolchain for retro game development, centered on first-class state machines, *Uchiguri* static RAM overlay, and an embedded `agent-man` MCP server. |
+| **`DOC-04`** | **[kinection](https://github.com/toyoshim-i/kinection)** | **[📖 Online Manual](https://toyoshim-i.github.io/kinection/)** | Headless, agent-native PCB placement and routing engine in Rust paired with `kinema`: direct IR sync, decoupling-aware placement, steerable multi-layer PathFinder routing, pours, SVG/PNG rendering, deterministic `.kicad_pcb` export, and headless `kicad-cli` DRC over CLI and MCP. |
 
 ---
 
